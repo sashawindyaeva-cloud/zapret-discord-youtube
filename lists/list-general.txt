@@ -49,6 +49,8 @@ discordsays.com
 discordsez.com
 discordstatus.com
 zendesk.com
+compute-1.amazonaws.com
+cloudfront.net
 frankerfacez.com
 ffzap.com
 betterttv.net
